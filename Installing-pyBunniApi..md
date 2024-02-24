@@ -8,3 +8,6 @@ The Installation of pyBuniApi is pretty simple. You can simply install it using 
 ```shell
 $ pip install pyBunniApi
 ```
+
+### Dependencies ###
+As of now, pyBunniApi only requires [requests](https://github.com/psf/requests). You don't have to do anything. Requests will be installed automatically if you install pyBunniApi.
