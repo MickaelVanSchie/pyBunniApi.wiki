@@ -17,6 +17,9 @@ BankAccount(
     }
 )
 ```
+
+***
+
 ### Bunni API functions ###
 - bank-accounts/list
 
