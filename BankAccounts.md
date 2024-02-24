@@ -18,6 +18,7 @@ BankAccount(
 )
 ```
 ### Bunni API functions ###
+- bank-accounts/list
 
 Right now Bunni has one function for Bank Accounts, which is receiving a list of all available bank accounts.
 We can use that API function with the following call.
