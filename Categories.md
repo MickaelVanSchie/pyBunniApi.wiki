@@ -16,6 +16,7 @@ Category(
 ```
 ### Bunni API Functions ###
 + categories/list
+
 Right now Bunni only offers one API call for categories. Calling this list will return a list of `BankAccounts`.
 We can use this function with the following call.
 ```python
