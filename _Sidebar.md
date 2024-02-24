@@ -11,4 +11,4 @@
 
 [Categories](https://github.com/sme4gle/pyBunniApi/wiki/Categories)
 
-[Contacts](https://github.com/sme4gle/pyBunniApi/wiki/Contact)
+[Contacts](https://github.com/sme4gle/pyBunniApi/wiki/Contacts)
