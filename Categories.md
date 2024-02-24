@@ -14,6 +14,9 @@ Category(
     ledger_number="1600",
 )
 ```
+
+***
+
 ### Bunni API Functions ###
 + categories/list
 
