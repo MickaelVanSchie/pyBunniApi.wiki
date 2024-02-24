@@ -16,3 +16,5 @@ Typing is enabled by default. If you want to disable typing and just receive dic
 ```python
 client.use_typing(False)
 ```
+
+In this documentation I'm mainly focussing on the typed variant. If you choose the untyped variant, variable names won't change. In that manner most of the documentation will be valid for both typed and untyped. But in order to use the entire client untyped you might need to create some custom code in order to read out various dict or JSON fields properly.
